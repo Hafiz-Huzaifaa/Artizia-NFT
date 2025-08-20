@@ -109,10 +109,11 @@ div.para {
   margin-top: 10px;
 }
 
-div.middle .one {
+.middle .one {
   display: flex;
   gap: 30px;
-  align-items: center;
+  align-items: baseline;
+  margin-top: 2px;
 }
 
 div.right .middle {
@@ -338,3 +339,4 @@ div.owner{
 
 
 }
+
